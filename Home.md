@@ -1,4 +1,4 @@
-# Toontown Python3 Wiki page
+# Toontown Python 3 Wiki page
 
 This wiki will provide you with the neccessary information to get a Toontown server setup in a (Unix) style environment, as well as how to run the client in a Unix style environment OR Windows environment.
 
@@ -72,6 +72,9 @@ For people who are beginners or just want a quick way to get a Toontown server s
 
 [Quick installation script](https://www.dropbox.com/s/mbdh1dmyrtlw2c5/toontown-src-installation-linux.sh?dl=0)
 
+Once this has been completed, change directory into the astron/linux folder, and you will see the bash files to start up the three main servers (Astron, Uberdog, AI) Astron *must* be started first. If you wish to use the start-all-services.sh bash script, you will need to install tmux.
+
+After your servers have been launched, you can now start your client.
 
 ***
 
