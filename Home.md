@@ -1,4 +1,4 @@
-# Toontown Python 3 Wiki page
+# Toontown Setup Wiki page
 
 This wiki will provide you with the neccessary information to get a Toontown server setup in a (Unix) style environment, as well as how to run the client in a Unix style environment OR Windows environment.
 
